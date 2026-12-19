@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking Management</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="page">
+    <header class="top">
+        <div>
+            <p class="eyebrow">SMART CITY • PARKING</p>
+            <h1>Smart Parking</h1>
+            <p class="sub">Find a space. Book a slot. Park with ease.</p>
+        </div>
+        <div class="summary">
+            <span>Available spaces</span>
+            <strong id="availableCount" data-testid="available-count">Loading...</strong>
+            <small>out of 12 slots</small>
+        </div>
+    </header>
+
+    <section class="panel">
+        <h2>Book a parking slot</h2>
+        <form id="bookingForm">
+            <label>Your name
+                <input id="ownerName" placeholder="Enter your name" required>
+            </label>
+            <label>Vehicle number
+                <input id="vehicleNumber" placeholder="e.g. KA09AB1234" required>
+            </label>
+            <button id="bookButton" type="submit">Book first available slot</button>
+        </form>
+        <p id="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+        <div class="section-head">
+            <div><h2>Parking layout</h2><p class="hint">Green = available · Red = occupied</p></div>
+            <button id="refreshButton" class="secondary" type="button">Refresh</button>
+        </div>
+        <div id="slotGrid" class="slots" aria-live="polite"></div>
+    </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

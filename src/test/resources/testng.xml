@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smart Parking Selenium TestNG Suite" verbose="1">
+    <test name="Parking webpage tests">
+        <classes>
+            <class name="com.aba.parking.ParkingBrowserTest"/>
+        </classes>
+    </test>
+</suite>
